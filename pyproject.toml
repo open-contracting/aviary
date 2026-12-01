@@ -1,5 +1,5 @@
 [project]
-name = "data-support"
+name = "aviary"
 version = "0.0.0"
 
 [tool.ruff]
